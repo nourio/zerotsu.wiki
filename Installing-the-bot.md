@@ -14,4 +14,4 @@ Now you're good to go.
 
 Run the bot using `node bot.js`.
 
-If you want it to run 24/7 go to >this< guide.
+If you want it to run 24/7 go to >[this](https://github.com/nourio/zerotsu/wiki/Running-The-Bot)< guide.
