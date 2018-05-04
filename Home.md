@@ -1,7 +1,6 @@
 # Welcome to the zerotsu wiki!
 
-## Installing The Bot
+### [Installing the bot](https://github.com/nourio/zerotsu/wiki/Installing-the-bot)
 
-## Running The Bot Automatically
+### [Running the bot](https://github.com/nourio/zerotsu/wiki/Running-The-Bot)
 
-## General F.A.Q's
